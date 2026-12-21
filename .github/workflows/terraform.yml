@@ -15,7 +15,7 @@ env:
 
 jobs:
   terraform:
-    environment: LAB05
+    environment: Lab05
     name: Provision AWS EC2
     runs-on: ubuntu-latest
     permissions:
